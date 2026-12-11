@@ -47,11 +47,11 @@ correlation_matrix = df_numerical.corr(method='pearson')
 print("\nCorrelation Matrix:")
 print(correlation_matrix.round(3))
 
-# Method 1: Heatmap with Seaborn (Recommended)
+# Method 1: Heatmap with Seaborn
 print("\nGenerating correlation heatmap...")
 plt.figure()
 
-# Create mask for upper triangle (optional)
+# Create mask for upper triangle
 mask = np.triu(np.ones_like(correlation_matrix, dtype=bool))
 
 # Create heatmap
